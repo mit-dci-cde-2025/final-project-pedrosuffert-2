@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "unbeast-agent"
+version = "0.1.0"
+description = "A Sovereign Financial AI Agent using Cashu and LLMs"
+authors = ["Pedro Suffert"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+streamlit = "*"
+groq = "*"
+requests = "*"
+qrcode = {extras = ["pil"], version = "*"}
+cashu = "0.18.2"
+bip32 = "*"
+mnemonic = "*"
+python-dotenv = "*"
+pydantic = "<2.0.0"
+marshmallow = "<4.0.0"
+
+[tool.poetry.group.dev.dependencies]
+mypy = "^1.8.0"
+black = "^24.0.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
